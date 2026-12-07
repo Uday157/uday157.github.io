@@ -16,3 +16,6 @@ Review the case study wording and CV. No portrait is included. The public CV omi
 
 ## V5 — Encrypted workspace
 Minimal dark security workspace with subtle green matrix character streams, a once-per-tab encrypted opening, skip intro, reduced motion, simulated terminal, scroll reveals, animated diagrams, timeline and magnetic buttons. No 3D object, portrait or network activity. Academic projects are in `work/reading.html`, separate from the home page showcase. All six original detail pages and the existing public CV are retained. Upload all extracted contents to the root, replacing matching files. Old V4 assets (`assets/v4.css`, `assets/v4.js`, `assets/ud-metal.svg`) are unused and may optionally be deleted.
+
+## V6 — Site-wide Matrix
+The fixed viewport Matrix background runs automatically on all eight HTML pages, including the reading archive and all detail pages. No website motion toggle or saved motion preference is used; the operating-system reduced-motion accessibility preference is still respected. The encrypted introduction plays once per tab session on the first eligible page; deep links with an anchor skip it. The background is a local visual simulation. Existing content and public CV remain unchanged.
